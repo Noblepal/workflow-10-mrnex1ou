@@ -125,13 +125,14 @@
       ]
     },
     "src/App.tsx": {
-      "lines": 51,
-      "lastModified": "2026-07-16T11:24:19.780Z",
+      "lines": 75,
+      "lastModified": "2026-07-16T11:34:45.104Z",
       "summary": "App component",
       "exports": [
         "default:App"
       ],
       "imports": [
+        "react",
         "react-router-dom",
         "@aime-platform/aime-feedback-module",
         "./TodoApp",
@@ -276,6 +277,18 @@
   "dependencies": {},
   "recentChanges": [
     {
+      "timestamp": "2026-07-16T11:34:45.024Z",
+      "file": "src/App.tsx",
+      "change": "modifyd src/App.tsx",
+      "type": "modify"
+    },
+    {
+      "timestamp": "2026-07-16T11:31:31.956Z",
+      "file": "src/App.tsx",
+      "change": "modifyd src/App.tsx",
+      "type": "modify"
+    },
+    {
       "timestamp": "2026-07-16T11:26:03.352Z",
       "file": "index.html",
       "change": "modifyd index.html",
@@ -321,18 +334,6 @@
       "timestamp": "2026-07-16T11:17:42.141Z",
       "file": "api/src/index.ts",
       "change": "modifyd api/src/index.ts",
-      "type": "modify"
-    },
-    {
-      "timestamp": "2026-07-16T11:17:38.146Z",
-      "file": "api/src/routes/todos.ts",
-      "change": "modifyd api/src/routes/todos.ts",
-      "type": "modify"
-    },
-    {
-      "timestamp": "2026-07-16T11:17:31.665Z",
-      "file": "api/src/entities/Todo.ts",
-      "change": "modifyd api/src/entities/Todo.ts",
       "type": "modify"
     }
   ]

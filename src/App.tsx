@@ -1,3 +1,4 @@
+import { Component } from 'react';
 import { HashRouter, Routes, Route, Link } from 'react-router-dom';
 import { FeedbackProvider } from '@aime-platform/aime-feedback-module';
 import { TodoApp } from './TodoApp';
@@ -12,6 +13,25 @@ declare global {
 
 // Set synchronously so the capture tool sees it immediately
 window.__APP_ROUTES__ = ['/', '/model-overview'];
+
+class ErrorBoundary extends Component<{ children: React.ReactNode }, { hasError: boolean }> {
+  constructor(props: { children: React.ReactNode }) {
+    super(props);
+    this.state = { hasError: false };
+  }
+  static getDerivedStateFromError() {
+    return { hasError: true };
+  }
+  componentDidCatch(error: Error, _info: React.ErrorInfo) {
+    console.warn('FeedbackProvider error boundary caught:', error.message);
+  }
+  render() {
+    if (this.state.hasError) {
+      return <>{this.props.children}</>;
+    }
+    return this.props.children;
+  }
+}
 
 function AppShell() {
   return (
@@ -34,17 +54,21 @@ function AppShell() {
 }
 
 export default function App() {
+  const content = <AppShell />;
+
   return (
-    <FeedbackProvider
-      projectId="6a58b824b755b2ac4b4e5eb6"
-      projectsMsBaseUrl={import.meta.env.VITE_FEEDBACK_PROJECTS_MS_URL}
-      projectsMsToken={import.meta.env.VITE_FEEDBACK_PROJECTS_MS_TOKEN}
-      filesMsApiBaseUrl={import.meta.env.VITE_FEEDBACK_FILES_MS_URL}
-      filesMsToken={import.meta.env.VITE_FEEDBACK_FILES_MS_TOKEN}
-      teamsUrl={import.meta.env.VITE_PROJECT_TOOLS_URL}
-      notifyUsers={import.meta.env.VITE_FEEDBACK_NOTIFY_USERS}
-    >
-      <AppShell />
-    </FeedbackProvider>
+    <ErrorBoundary>
+      <FeedbackProvider
+        projectId="6a58b824b755b2ac4b4e5eb6"
+        projectsMsBaseUrl={import.meta.env.VITE_FEEDBACK_PROJECTS_MS_URL}
+        projectsMsToken={import.meta.env.VITE_FEEDBACK_PROJECTS_MS_TOKEN}
+        filesMsApiBaseUrl={import.meta.env.VITE_FEEDBACK_FILES_MS_URL}
+        filesMsToken={import.meta.env.VITE_FEEDBACK_FILES_MS_TOKEN}
+        teamsUrl={import.meta.env.VITE_PROJECT_TOOLS_URL}
+        notifyUsers={import.meta.env.VITE_FEEDBACK_NOTIFY_USERS}
+      >
+        {content}
+      </FeedbackProvider>
+    </ErrorBoundary>
   );
 }
