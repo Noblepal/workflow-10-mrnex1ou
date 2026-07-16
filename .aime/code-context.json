@@ -1,0 +1,339 @@
+{
+  "version": 1,
+  "project": {
+    "name": "app",
+    "stack": [],
+    "createdAt": "2026-07-16T11:15:12.157Z"
+  },
+  "files": {
+    ".aime/blueprint/customers.json": {
+      "lines": 7,
+      "lastModified": "2026-07-16T11:15:54.013Z",
+      "summary": "customers.json",
+      "exports": [],
+      "imports": []
+    },
+    ".aime/blueprint/functions.json": {
+      "lines": 33,
+      "lastModified": "2026-07-16T11:15:57.251Z",
+      "summary": "functions.json",
+      "exports": [],
+      "imports": []
+    },
+    ".aime/blueprint/experiences.json": {
+      "lines": 35,
+      "lastModified": "2026-07-16T11:16:01.676Z",
+      "summary": "experiences.json",
+      "exports": [],
+      "imports": []
+    },
+    ".aime/blueprint/information.json": {
+      "lines": 58,
+      "lastModified": "2026-07-16T11:16:06.389Z",
+      "summary": "information.json",
+      "exports": [],
+      "imports": []
+    },
+    ".aime/blueprint/knowledge.json": {
+      "lines": 33,
+      "lastModified": "2026-07-16T11:16:10.226Z",
+      "summary": "knowledge.json",
+      "exports": [],
+      "imports": []
+    },
+    ".aime/blueprint/services.json": {
+      "lines": 53,
+      "lastModified": "2026-07-16T11:16:15.472Z",
+      "summary": "services.json",
+      "exports": [],
+      "imports": []
+    },
+    "package.json": {
+      "lines": 36,
+      "lastModified": "2026-07-16T11:16:22.741Z",
+      "summary": "Package configuration",
+      "exports": [],
+      "imports": []
+    },
+    "tailwind.config.js": {
+      "lines": 7,
+      "lastModified": "2026-07-16T11:16:23.542Z",
+      "summary": "Configuration file",
+      "exports": [
+        "default"
+      ],
+      "imports": []
+    },
+    "postcss.config.js": {
+      "lines": 2,
+      "lastModified": "2026-07-16T11:16:24.048Z",
+      "summary": "Configuration file",
+      "exports": [
+        "default"
+      ],
+      "imports": []
+    },
+    "Dockerfile": {
+      "lines": 25,
+      "lastModified": "2026-07-16T11:16:25.761Z",
+      "summary": "Dockerfile",
+      "exports": [],
+      "imports": []
+    },
+    "public/seed.json": {
+      "lines": 33,
+      "lastModified": "2026-07-16T11:16:29.296Z",
+      "summary": "seed.json",
+      "exports": [],
+      "imports": []
+    },
+    "src/types.ts": {
+      "lines": 7,
+      "lastModified": "2026-07-16T11:16:37.438Z",
+      "summary": "Type definitions",
+      "exports": [
+        "Todo"
+      ],
+      "imports": []
+    },
+    "src/api.ts": {
+      "lines": 64,
+      "lastModified": "2026-07-16T11:16:40.926Z",
+      "summary": "api.ts",
+      "exports": [],
+      "imports": [
+        "./types"
+      ]
+    },
+    "src/index.css": {
+      "lines": 19,
+      "lastModified": "2026-07-16T11:16:42.563Z",
+      "summary": "Stylesheet",
+      "exports": [],
+      "imports": []
+    },
+    "src/main.tsx": {
+      "lines": 9,
+      "lastModified": "2026-07-16T11:16:49.615Z",
+      "summary": "main component",
+      "exports": [],
+      "imports": [
+        "react",
+        "react-dom/client",
+        "./App",
+        "./index.css"
+      ]
+    },
+    "src/App.tsx": {
+      "lines": 51,
+      "lastModified": "2026-07-16T11:24:19.780Z",
+      "summary": "App component",
+      "exports": [
+        "default:App"
+      ],
+      "imports": [
+        "react-router-dom",
+        "@aime-platform/aime-feedback-module",
+        "./TodoApp",
+        "./ModelOverview"
+      ]
+    },
+    "src/TodoApp.tsx": {
+      "lines": 200,
+      "lastModified": "2026-07-16T11:24:25.464Z",
+      "summary": "TodoApp component",
+      "exports": [
+        "TodoApp"
+      ],
+      "imports": [
+        "react",
+        "react-router-dom",
+        "lucide-react",
+        "./types",
+        "./api"
+      ]
+    },
+    "src/ModelOverview.tsx": {
+      "lines": 68,
+      "lastModified": "2026-07-16T11:17:21.511Z",
+      "summary": "ModelOverview component",
+      "exports": [
+        "ModelOverview"
+      ],
+      "imports": [
+        "react-router-dom",
+        "lucide-react"
+      ]
+    },
+    "api/package.json": {
+      "lines": 29,
+      "lastModified": "2026-07-16T11:17:26.678Z",
+      "summary": "Package configuration",
+      "exports": [],
+      "imports": []
+    },
+    "api/tsconfig.json": {
+      "lines": 27,
+      "lastModified": "2026-07-16T11:17:28.705Z",
+      "summary": "TypeScript configuration",
+      "exports": [],
+      "imports": []
+    },
+    "api/.env.example": {
+      "lines": 4,
+      "lastModified": "2026-07-16T11:17:29.468Z",
+      "summary": ".env.example",
+      "exports": [],
+      "imports": []
+    },
+    "api/src/data-source.ts": {
+      "lines": 13,
+      "lastModified": "2026-07-16T11:17:30.653Z",
+      "summary": "Exports: AppDataSource",
+      "exports": [
+        "AppDataSource"
+      ],
+      "imports": [
+        "reflect-metadata",
+        "typeorm",
+        "./entities/Todo"
+      ]
+    },
+    "api/src/entities/Todo.ts": {
+      "lines": 17,
+      "lastModified": "2026-07-16T11:17:31.678Z",
+      "summary": "Exports: Todo",
+      "exports": [
+        "Todo"
+      ],
+      "imports": [
+        "typeorm"
+      ]
+    },
+    "api/src/routes/todos.ts": {
+      "lines": 115,
+      "lastModified": "2026-07-16T11:17:38.160Z",
+      "summary": "Exports: default:router",
+      "exports": [
+        "default:router"
+      ],
+      "imports": [
+        "express",
+        "../data-source",
+        "../entities/Todo"
+      ]
+    },
+    "api/src/index.ts": {
+      "lines": 55,
+      "lastModified": "2026-07-16T11:17:42.152Z",
+      "summary": "index.ts",
+      "exports": [],
+      "imports": [
+        "express",
+        "cors",
+        "swagger-jsdoc",
+        "swagger-ui-express",
+        "./data-source",
+        "./routes/todos"
+      ]
+    },
+    "tsconfig.node.json": {
+      "lines": 12,
+      "lastModified": "2026-07-16T11:17:46.125Z",
+      "summary": "Configuration file",
+      "exports": [],
+      "imports": []
+    },
+    ".env.example": {
+      "lines": 9,
+      "lastModified": "2026-07-16T11:17:47.108Z",
+      "summary": ".env.example",
+      "exports": [],
+      "imports": []
+    },
+    ".aime/config.json": {
+      "lines": 6,
+      "lastModified": "2026-07-16T11:17:47.682Z",
+      "summary": "Configuration file",
+      "exports": [],
+      "imports": []
+    },
+    "src/vite-env.d.ts": {
+      "lines": 2,
+      "lastModified": "2026-07-16T11:20:40.170Z",
+      "summary": "vite-env.d.ts",
+      "exports": [],
+      "imports": []
+    },
+    "index.html": {
+      "lines": 1,
+      "lastModified": "2026-07-16T11:26:03.395Z",
+      "summary": "HTML entry point",
+      "exports": [],
+      "imports": []
+    }
+  },
+  "dependencies": {},
+  "recentChanges": [
+    {
+      "timestamp": "2026-07-16T11:26:03.352Z",
+      "file": "index.html",
+      "change": "modifyd index.html",
+      "type": "modify"
+    },
+    {
+      "timestamp": "2026-07-16T11:24:25.419Z",
+      "file": "src/TodoApp.tsx",
+      "change": "modifyd src/TodoApp.tsx",
+      "type": "modify"
+    },
+    {
+      "timestamp": "2026-07-16T11:24:19.717Z",
+      "file": "src/App.tsx",
+      "change": "modifyd src/App.tsx",
+      "type": "modify"
+    },
+    {
+      "timestamp": "2026-07-16T11:20:40.127Z",
+      "file": "src/vite-env.d.ts",
+      "change": "modifyd src/vite-env.d.ts",
+      "type": "modify"
+    },
+    {
+      "timestamp": "2026-07-16T11:17:47.668Z",
+      "file": ".aime/config.json",
+      "change": "modifyd .aime/config.json",
+      "type": "modify"
+    },
+    {
+      "timestamp": "2026-07-16T11:17:47.096Z",
+      "file": ".env.example",
+      "change": "modifyd .env.example",
+      "type": "modify"
+    },
+    {
+      "timestamp": "2026-07-16T11:17:46.096Z",
+      "file": "tsconfig.node.json",
+      "change": "modifyd tsconfig.node.json",
+      "type": "modify"
+    },
+    {
+      "timestamp": "2026-07-16T11:17:42.141Z",
+      "file": "api/src/index.ts",
+      "change": "modifyd api/src/index.ts",
+      "type": "modify"
+    },
+    {
+      "timestamp": "2026-07-16T11:17:38.146Z",
+      "file": "api/src/routes/todos.ts",
+      "change": "modifyd api/src/routes/todos.ts",
+      "type": "modify"
+    },
+    {
+      "timestamp": "2026-07-16T11:17:31.665Z",
+      "file": "api/src/entities/Todo.ts",
+      "change": "modifyd api/src/entities/Todo.ts",
+      "type": "modify"
+    }
+  ]
+}

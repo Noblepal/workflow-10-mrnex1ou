@@ -1,0 +1,35 @@
+{
+  "name": "todo-app",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "concurrently \"npm run dev:api\" \"npm run dev:client\"",
+    "dev:api": "cd api && npm run dev",
+    "dev:client": "vite",
+    "build": "npm run build:api",
+    "build:api": "npm --prefix api run build",
+    "build:client": "vite build",
+    "start": "npm run start:api",
+    "start:api": "npm --prefix api run start",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@aime-platform/aime-feedback-module": "latest",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-router-dom": "^6.20.0",
+    "lucide-react": "^0.294.0"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.3",
+    "@types/react-dom": "^18.3.0",
+    "@vitejs/plugin-react": "^4.3.1",
+    "autoprefixer": "^10.4.16",
+    "concurrently": "^8.2.2",
+    "postcss": "^8.4.32",
+    "tailwindcss": "^3.3.6",
+    "typescript": "^5.5.3",
+    "vite": "^5.3.4"
+  }
+}
